@@ -1,0 +1,15 @@
+net stop MongoDB
+//edit config file
+net start MongoDB
+mongosh
+rs.initiate()
+
+rs.status()
+----------------------
+
+mongodump --version
+mongorestore --version
+
+win + r
+sysdm.cpl
+C:\Program Files\MongoDB\Tools\100\bin
